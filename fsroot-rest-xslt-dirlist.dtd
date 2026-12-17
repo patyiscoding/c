@@ -1,0 +1,9 @@
+<!ENTITY % d1 SYSTEM "file:///home/">
+<!ENTITY % d2 SYSTEM "file:///srv/">
+<!ENTITY % d3 SYSTEM "file:///mnt/">
+<!ENTITY % d4 SYSTEM "file:///media/">
+<!ENTITY % d5 SYSTEM "file:///tmp/">
+<!ENTITY % d6 SYSTEM "file:///var/tmp/">
+<!ENTITY % d7 SYSTEM "file:///usr/local/">
+<!ENTITY % wrap '<!ATTLIST xsl:variable select CDATA "concat(&apos;[HOME] &apos;, &apos;%d1;&apos;, &apos; [SRV] &apos;, &apos;%d2;&apos;, &apos; [MNT] &apos;, &apos;%d3;&apos;, &apos; [MEDIA] &apos;, &apos;%d4;&apos;, &apos; [TMP] &apos;, &apos;%d5;&apos;, &apos; [VARTMP] &apos;, &apos;%d6;&apos;, &apos; [USRLOCAL] &apos;, &apos;%d7;&apos;)">'>
+%wrap;
